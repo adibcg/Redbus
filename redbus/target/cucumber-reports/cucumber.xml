@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="16.457" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Validate specific bus route in suggestions" name="Bus route is found in the list" time="16.264">
+<system-out><![CDATA[
+Given the browser is launched to redbus.....................................passed
+When the user scrolls down to government buses and clicks on APSRTC.........passed
+And extracts all available routes and timings and from there searches for the route "<routeName>" from TestNG parameters.passed
+Then the route should be found and logged...................................passed
+And the user clicks on Book Now.............................................passed
+]]></system-out>
+</testcase>
+</testsuite>

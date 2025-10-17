@@ -1,0 +1,10 @@
+
+Scenario: Book ticket with passenger details from Excel                              [90m# src/test/resource/Features/Booking.feature:7[0m
+  [32mGiven [0m[32mthe browser is launched and the user navigates to the APSRTC booking website[0m [90m# com.redbus.stepdefinitions.booking.BookingStepDef.the_browser_is_launched_and_the_user_navigates_to_the_apsrtc_booking_website()[0m
+  [32mWhen [0m[32mthe user enters source, destination, and travel date[0m                          [90m# com.redbus.stepdefinitions.booking.BookingStepDef.the_user_enters_source_destination_and_travel_date()[0m
+  [32mAnd [0m[32mclicks on Search Buses and clicks on the first bus[0m                             [90m# com.redbus.stepdefinitions.booking.BookingStepDef.clicks_on_search_buses_and_clicks_on_the_first_bus()[0m
+  [32mAnd [0m[32mselects a seat[0m                                                                 [90m# com.redbus.stepdefinitions.booking.BookingStepDef.selects_a_seat()[0m
+  [32mAnd [0m[32mselects boarding point, and departure point[0m                                    [90m# com.redbus.stepdefinitions.booking.BookingStepDef.selects_boarding_point_and_departure_point()[0m
+  [32mAnd [0m[32mclicks on Fill Passenger Details[0m                                               [90m# com.redbus.stepdefinitions.booking.BookingStepDef.clicks_on_fill_passenger_details()[0m
+  [32mAnd [0m[32mfills in passenger details[0m                                                     [90m# com.redbus.stepdefinitions.booking.BookingStepDef.fills_in_passenger_details()[0m
+  [32mThen [0m[32mthe user clicks on Continue Booking[0m                                           [90m# com.redbus.stepdefinitions.booking.BookingStepDef.the_user_clicks_on()[0m

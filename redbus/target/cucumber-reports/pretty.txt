@@ -1,0 +1,7 @@
+
+Scenario: Bus route is found in the list                                                                                   [90m# src/test/resource/Features/FindBusRoute.feature:7[0m
+  [32mGiven [0m[32mthe browser is launched to redbus[0m                                                                                  [90m# com.redbus.stepdefinitions.findbusroute.FindBusRouteStepDef.the_browser_is_launched_to_redbus()[0m
+  [32mWhen [0m[32mthe user scrolls down to government buses and clicks on APSRTC[0m                                                      [90m# com.redbus.stepdefinitions.findbusroute.FindBusRouteStepDef.the_user_scrolls_down_to_government_buses_and_clicks_on_apsrtc()[0m
+  [32mAnd [0m[32mextracts all available routes and timings and from there searches for the route [0m[32m[1m"<routeName>"[0m[32m from TestNG parameters[0m [90m# com.redbus.stepdefinitions.findbusroute.FindBusRouteStepDef.extracts_all_available_routes_and_timings_and_from_there_searches_for_the_route_from_test_ng_parameters(java.lang.String)[0m
+  [32mThen [0m[32mthe route should be found and logged[0m                                                                                [90m# com.redbus.stepdefinitions.findbusroute.FindBusRouteStepDef.the_route_should_be_found_and_logged()[0m
+  [32mAnd [0m[32mthe user clicks on Book Now[0m                                                                                          [90m# com.redbus.stepdefinitions.findbusroute.FindBusRouteStepDef.the_user_clicks_on_book_now()[0m
